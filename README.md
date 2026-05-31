@@ -281,6 +281,19 @@ Output Tokens : 100
    - QA engineer must define clear acceptance criteria
 
 ---
+### Why did "Regression Testing" FAIL?
+Promptfoo's `contains` assertion is case-sensitive.
+
+- AI response: "**R**egression testing is..."  
+- Assertion checked for: "regression" (lowercase)
+- Result: FAIL ❌
+
+**Fix applied:** Changed to `icontains` (case-insensitive)
+- Result: PASS ✅
+
+**Key Learning:** Always use `icontains` over `contains` 
+for LLM response validation — AI output casing is 
+unpredictable.
 
 ## 🔒 Security Note
 - `promptfooconfig.yaml` is added to `.gitignore`
