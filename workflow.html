@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body { background: white; margin: 40px; font-family: Arial, sans-serif; }
+</style>
+</head>
+<body>
+<svg width="680" viewBox="0 0 680 520" xmlns="http://www.w3.org/2000/svg">
+<!-- Title -->
+<text font-size="16" font-weight="500" x="340" y="36" text-anchor="middle" fill="#1a1a1a">LLM evaluation workflow — Promptfoo + Claude AI</text>
+
+<!-- Feature -->
+<rect x="240" y="60" width="200" height="50" rx="8" fill="#534AB7" stroke="#3C3489" stroke-width="0.5"/>
+<text font-size="14" font-weight="500" x="340" y="81" text-anchor="middle" fill="#EEEDFE">Feature / requirement</text>
+<text font-size="12" x="340" y="99" text-anchor="middle" fill="#AFA9EC">What needs to be tested?</text>
+
+<!-- Arrow -->
+<line x1="340" y1="110" x2="340" y2="138" stroke="#888" stroke-width="1.5" marker-end="url(#arr)"/>
+
+<!-- Prompt design -->
+<rect x="240" y="140" width="200" height="50" rx="8" fill="#0F6E56" stroke="#085041" stroke-width="0.5"/>
+<text font-size="14" font-weight="500" x="340" y="161" text-anchor="middle" fill="#E1F5EE">Prompt design</text>
+<text font-size="12" x="340" y="179" text-anchor="middle" fill="#9FE1CB">Write test prompt template</text>
+
+<!-- Arrows to config and assertions -->
+<line x1="310" y1="190" x2="182" y2="218" stroke="#888" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="370" y1="190" x2="498" y2="218" stroke="#888" stroke-width="1.5" marker-end="url(#arr)"/>
+
+<!-- Promptfoo config -->
+<rect x="80" y="220" width="200" height="50" rx="8" fill="#185FA5" stroke="#0C447C" stroke-width="0.5"/>
+<text font-size="14" font-weight="500" x="180" y="241" text-anchor="middle" fill="#E6F1FB">Promptfoo config</text>
+<text font-size="12" x="180" y="259" text-anchor="middle" fill="#85B7EB">Provider + test cases</text>
+
+<!-- Assertions -->
+<rect x="400" y="220" width="200" height="50" rx="8" fill="#854F0B" stroke="#633806" stroke-width="0.5"/>
+<text font-size="14" font-weight="500" x="500" y="241" text-anchor="middle" fill="#FAEEDA">Assertions defined</text>
+<text font-size="12" x="500" y="259" text-anchor="middle" fill="#FAC775">contains, similarity, etc.</text>
+
+<!-- Arrows to Claude eval -->
+<line x1="182" y1="270" x2="312" y2="308" stroke="#888" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="498" y1="270" x2="368" y2="308" stroke="#888" stroke-width="1.5" marker-end="url(#arr)"/>
+
+<!-- Claude AI evaluation -->
+<rect x="240" y="310" width="200" height="50" rx="8" fill="#993C1D" stroke="#712B13" stroke-width="0.5"/>
+<text font-size="14" font-weight="500" x="340" y="331" text-anchor="middle" fill="#FAECE7">Claude AI evaluation</text>
+<text font-size="12" x="340" y="349" text-anchor="middle" fill="#F0997B">promptfoo eval</text>
+
+<!-- Arrows to Pass/Fail -->
+<line x1="310" y1="388" x2="172" y2="388" stroke="#888" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="370" y1="388" x2="418" y2="388" stroke="#888" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="340" y1="360" x2="340" y2="376" stroke="#888" stroke-width="1.5"/>
+<line x1="170" y1="376" x2="510" y2="376" stroke="#888" stroke-width="1.5"/>
+
+<!-- Pass -->
+<rect x="80" y="390" width="180" height="50" rx="8" fill="#3B6D11" stroke="#27500A" stroke-width="0.5"/>
+<text font-size="14" font-weight="500" x="170" y="411" text-anchor="middle" fill="#EAF3DE">Pass ✓</text>
+<text font-size="12" x="170" y="429" text-anchor="middle" fill="#C0DD97">Assertion met</text>
+
+<!-- Fail -->
+<rect x="420" y="390" width="180" height="50" rx="8" fill="#A32D2D" stroke="#791F1F" stroke-width="0.5"/>
+<text font-size="14" font-weight="500" x="510" y="411" text-anchor="middle" fill="#FCEBEB">Fail ✗</text>
+<text font-size="12" x="510" y="429" text-anchor="middle" fill="#F7C1C1">Fix prompt / assertion</text>
+
+<!-- Iterate arrow -->
+<path d="M600 415 Q650 415 650 250 Q650 80 430 80" fill="none" stroke="#aaa" stroke-width="1" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+<text font-size="12" x="658" y="254" fill="#555">iterate</text>
+
+<!-- Arrows to Browser report -->
+<line x1="170" y1="440" x2="290" y2="458" stroke="#888" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="510" y1="440" x2="390" y2="458" stroke="#888" stroke-width="1.5" marker-end="url(#arr)"/>
+
+<!-- Browser report -->
+<rect x="240" y="460" width="200" height="44" rx="8" fill="#5F5E5A" stroke="#444441" stroke-width="0.5"/>
+<text font-size="14" font-weight="500" x="340" y="478" text-anchor="middle" fill="#F1EFE8">Browser report</text>
+<text font-size="12" x="340" y="496" text-anchor="middle" fill="#D3D1C7">promptfoo view</text>
+
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M2 1L8 5L2 9" fill="none" stroke="#888" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</marker>
+</defs>
+</svg>
+</body>
+</html>
